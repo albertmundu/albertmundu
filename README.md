@@ -1,18 +1,23 @@
-<h3 align="left">Hi, I'm Albert Mundu</h3>
-<p>I am pursuing my PhD from IIIT Allahabad, India. I work on Computer Vision, Natural Language Processing, and Multi-Modal AI. I prefer to design AI models using PyTorch and TensorFlow 2.0+.</p>
+### Hi, I'm Dr. Albert Mundu 👋
 
-:fire: Interested to collaborate on the projects covering: 
-- Object Detection
-- Image Scene Graph Generation
-- Visual Understanding
-- Image/Video Captioning
-- Vision-Text
-- GANs
-- Diffusion
-- Multi-modal AI
+I hold a **Ph.D. in Information Technology** from **IIIT Allahabad, India** (Computer Vision & Biometrics Lab), where my doctoral research focused on *Efficient Semantic-Aware Deep Learning Frameworks for Multimodal Scene Understanding*. 
 
+Currently, I am working on forensic sketch-to-face synthesis and recognition systems under an I-DAPT Hub Foundation (IIT BHU) funded project, alongside publishing in multimodal vision-language modeling.
 
+🔬 **Research Interests**
+- Multimodal AI & Vision-Language Models (VLMs)
+- Vision Transformers (ViT) & Diffusion Transformers (DiT)
+- Image/Video Captioning & Scene Graph Generation
+- Object Detection & Image-to-Image Translation
 
+🛠️ **Core Stack**
+- **Frameworks:** PyTorch, Hugging Face (`transformers`, `diffusers`, `peft`, `accelerate`), PyTorch Lightning
+- **Scale & Infra:** Distributed Data Parallel (`torchrun`), Multi-GPU training
+
+🤝 **Open to Collaborations & Opportunities**
+I am actively interested in research collaborations, faculty/research roles, and open-source contributions in efficient multimodal architectures and generative vision.
+
+🌐 **Connect:** [Portfolio](https://albertmundu.github.io) · [ORCID](https://orcid.org/0000-0002-9987-1580) · [Email](mailto:albert.adel007@gmail.com)
 
 
 
