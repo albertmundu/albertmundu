@@ -17,7 +17,7 @@ Currently, I am working on forensic sketch-to-face synthesis and recognition sys
 🤝 **Open to Collaborations & Opportunities**
 I am actively interested in research collaborations, faculty/research roles, and open-source contributions in efficient multimodal architectures and generative vision.
 
-🌐 **Connect:** [Portfolio](https://albertmundu.github.io) · [ORCID](https://orcid.org/0000-0002-9987-1580) · [Email](mailto:albert.adel007@gmail.com)
+🌐 **Connect:** [Portfolio](https://albertmundu.github.io) · [ORCID](https://orcid.org/0000-0002-9987-1580) 
 
 
 
